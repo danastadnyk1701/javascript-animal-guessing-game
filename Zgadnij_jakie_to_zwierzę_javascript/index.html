@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Animal Sound</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="text-container">
+        <h1 class="beautiful-text">Zgadnij, jakie to zwierzę!</h1>
+    </div>  
+    <div class="container">
+        <button id="random-sound-button">Posłuchaj głosu zwierzęcia</button>
+    </div>
+    <div class="animal-container">
+        <div class="card" data-sound="kot" data-name="Kot">
+            <img src="img/kot.jpg" alt="Kot">
+        </div>
+        <div class="card" data-sound="krowa" data-name="Krowa">
+            <img src="img/krowa.jpg" alt="Krowa">
+        </div>
+        <div class="card" data-sound="pios" data-name="Pies">
+            <img src="img/pios.jpg" alt="Pies">
+        </div>
+        <div class="card" data-sound="zaba" data-name="Żaba">
+            <img src="img/zaba.jpg" alt="Żaba">
+        </div>
+        <div class="card" data-sound="kon" data-name="Koń">
+            <img src="img/kon.jpg" alt="Koń">
+        </div>
+        <div class="card" data-sound="owca" data-name="Owca">
+            <img src="img/owca.jpg" alt="Owca">
+        </div>
+        <div class="card" data-sound="kogut" data-name="Kogut">
+            <img src="img/kogut.jpg" alt="Kogut">
+        </div>
+        <div class="card" data-sound="swinka" data-name="Świnka">
+            <img src="img/swinka.jpg" alt="Świnka">
+        </div>
+        <div class="card" data-sound="slon" data-name="Słoń">
+            <img src="img/slon.jpg" alt="Słoń">
+        </div>
+        <div class="card" data-sound="ptak" data-name="Ptak">
+            <img src="img/ptak.jpg" alt="Ptak">
+        </div>
+        <div class="card" data-sound="pszczola" data-name="Pszczoła">
+            <img src="img/pszczola.jpg" alt="Pszczoła">
+        </div>
+        <div class="card" data-sound="niedwiedz" data-name="Niedźwiedź">
+            <img src="img/niedwiedz.jpg" alt="Niedźwiedź">
+        </div>
+        <div class="card" data-sound="osel" data-name="Osiol">
+            <img src="img/osel.jpg" alt="Osiol">
+        </div>
+        <div class="card" data-sound="lev" data-name="lev">
+            <img src="img/lev.jpg" alt="Lev">
+        </div>
+    </div>
+
+    <div id="result-panel" class="hidden">
+        <div class="panel-content">
+            <p id="result-text"></p>
+            <button id="next-sound-button">Posłuchaj następnego zwierzęcia</button>
+        </div>
+    </div>
+
+    <audio class="player"></audio>
+    <script src="app.js"></script>
+</body>
+
+</html>
+
+
+
